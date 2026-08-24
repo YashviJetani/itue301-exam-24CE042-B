@@ -1,4 +1,4 @@
-const mongoose = require('mongoose');
+const mongoose = require('../local_mongoose');
 
 const trainerSchema = new mongoose.Schema({
   name: {

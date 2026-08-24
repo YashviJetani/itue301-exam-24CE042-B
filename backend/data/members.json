@@ -1,0 +1,22 @@
+[
+  {
+    "name": "John Doe",
+    "email": "member@fitzone.com",
+    "phone": "1234567890",
+    "membershipType": "premium",
+    "role": "member",
+    "_id": "a9c37b3703afd5233da60ec1",
+    "createdAt": "2026-08-24T08:19:45.686Z",
+    "updatedAt": "2026-08-24T08:19:45.686Z"
+  },
+  {
+    "name": "Admin User",
+    "email": "admin@fitzone.com",
+    "phone": "9876543210",
+    "membershipType": "platinum",
+    "role": "admin",
+    "_id": "f820c9e86f6bfa557fbaa280",
+    "createdAt": "2026-08-24T08:19:45.710Z",
+    "updatedAt": "2026-08-24T08:19:45.711Z"
+  }
+]

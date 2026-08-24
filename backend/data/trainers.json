@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Alex Rivera",
+    "specialization": "Strength & Conditioning",
+    "available": true,
+    "_id": "a359971f03e70fef5662388d",
+    "createdAt": "2026-08-24T08:19:45.679Z",
+    "updatedAt": "2026-08-24T08:19:45.682Z"
+  },
+  {
+    "name": "Sarah Chen",
+    "specialization": "Yoga & Mindfulness",
+    "available": true,
+    "_id": "e32b62f8fbae90f1beea2d00",
+    "createdAt": "2026-08-24T08:19:45.683Z",
+    "updatedAt": "2026-08-24T08:19:45.683Z"
+  },
+  {
+    "name": "Marcus Johnson",
+    "specialization": "HIIT & Cardio",
+    "available": false,
+    "_id": "01ad645006c84f8a089d872d",
+    "createdAt": "2026-08-24T08:19:45.683Z",
+    "updatedAt": "2026-08-24T08:19:45.683Z"
+  },
+  {
+    "name": "Elena Rostova",
+    "specialization": "Pilates",
+    "available": true,
+    "_id": "f11cc0866af9adbd2f18700b",
+    "createdAt": "2026-08-24T08:19:45.684Z",
+    "updatedAt": "2026-08-24T08:19:45.684Z"
+  }
+]

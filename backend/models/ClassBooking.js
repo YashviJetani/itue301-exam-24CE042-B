@@ -1,4 +1,4 @@
-const mongoose = require('mongoose');
+const mongoose = require('../local_mongoose');
 
 const classBookingSchema = new mongoose.Schema({
   memberId: {

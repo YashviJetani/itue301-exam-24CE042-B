@@ -1,4 +1,4 @@
-const mongoose = require('mongoose');
+const mongoose = require('../local_mongoose');
 
 const memberSchema = new mongoose.Schema({
   name: {
